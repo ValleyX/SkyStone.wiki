@@ -6,4 +6,5 @@ Welcome to the ValleyX Robotic wiki!
 
 [Same Basic Java Instructions](https://www.learnjavaonline.org)
 
+Need Schoology account
 [Basic Robotics Java Videos](https://app.schoology.com/page/1308817258)
