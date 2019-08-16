@@ -1,1 +1,1 @@
-![](images\GitInstructions.png)
+![](blob/master/images/GitInstructions.png)
