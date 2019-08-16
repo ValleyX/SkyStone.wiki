@@ -4,6 +4,6 @@ Welcome to the ValleyX Robotic wiki!
 
 [Git Instructions](Git-Instructions)
 
-[Learn Java Online](https://www.learnjavaonline.org)
+[Same Basic Java Instructions](https://www.learnjavaonline.org)
 
 [Basic Robotics Java Videos](https://app.schoology.com/page/1308817258)
