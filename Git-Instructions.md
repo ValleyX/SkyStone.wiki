@@ -1,1 +1,1 @@
-![](blob/master/images/GitInstructions.png)
+![](https://github.com/ValleyX/SkyStone/wiki/images/GitInstructions.png)
