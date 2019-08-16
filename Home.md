@@ -6,6 +6,8 @@ Create a github account - Go http://github.com and click on create an account.  
 
 [Git Instructions](Git-Instructions)
 
+[Programming Flow Example](Programming-Flow-Example)
+
 [Same Basic Java Instructions](https://www.learnjavaonline.org)
 
 Need Schoology account - 
