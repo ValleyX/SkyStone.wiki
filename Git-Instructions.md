@@ -1,1 +1,1 @@
-[[images\GitInstuctions.png]]
+![](images/GitInstructions.png)
