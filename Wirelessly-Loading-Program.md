@@ -7,7 +7,7 @@ Starting with the Robot Controller Phone you wish to program:
 
 
 ***
-
+Only need to do this if phone has been power-cycled or Android Studio has been closed and reopened.  
 * Connect a USB cable from the PC to the Robot Controller phone.  (The phone may ask if OK to use USB, click the box for always OK)
 * From Android Studio: click the play button.   
 * You will see a pop up for Select Deployment Target
