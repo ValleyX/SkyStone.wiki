@@ -1,1 +1,1 @@
-[[blob/master/images/GitInstuctions.png]]
+[[images\GitInstuctions.png]]
