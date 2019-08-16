@@ -11,7 +11,7 @@ Only need to do this if phone has been power-cycled or Android Studio has been c
 * Connect a USB cable from the PC to the Robot Controller phone.  (The phone may ask if OK to use USB, click the box for always OK)
 * From Android Studio: click the play button.   
 * You will see a pop up for Select Deployment Target
-* Select the only target there and what for completion.
+* Select the only target there and wait for completion.
 * From Android studio: select Tools->External Tools->Enable ADB over TCP/IP
 * Remove USB cable
 * From Android studio: select Tools->External Tools->Connect to ADB over Wifi Direct
