@@ -1,3 +1,4 @@
+Git Layout
 [[images/GitLayout.png]]
 
 [[images/GitInstructions.png]]
