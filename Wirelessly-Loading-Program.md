@@ -16,5 +16,5 @@ Only need to do this if phone has been power-cycled or Android Studio has been c
 * Remove USB cable
 * From Android studio: select Tools->External Tools->Connect to ADB over Wifi Direct
 * From Android Studio: click the play button again.  Now the only deployment target will be the Wi-fi one.
-* Now you can make changes and click play to deploy to robot via wifi
+* Now you can make changes and click play to deploy to robot via wi-fi by just hitting play
 
