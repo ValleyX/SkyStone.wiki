@@ -1,1 +1,1 @@
-[[https://github.com/ValleyX/SkyStone/wiki/images/GitInstructions.png]]
+[[images/GitInstructions.png]]
