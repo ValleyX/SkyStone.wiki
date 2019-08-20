@@ -8,7 +8,7 @@ Create a github account - Go http://github.com and click on create an account.  
 
 [Programming Flow Example](Programming-Flow-Example)
 
-[Same Basic Java Instructions](https://www.learnjavaonline.org)
+[Some Basic Java Instructions](https://www.learnjavaonline.org)
 
 Need Schoology account - 
 [Basic Robotics Java Videos](https://app.schoology.com/page/1308817258)
