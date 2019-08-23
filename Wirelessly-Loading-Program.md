@@ -1,4 +1,4 @@
-Starting with the Robot Controller Phone you wish to program:
+# Starting with the Robot Controller Phone you wish to program:
 
 * Open up FTC application
 * Select Program and Manage
