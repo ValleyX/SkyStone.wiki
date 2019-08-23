@@ -1,12 +1,12 @@
 # Welcome to the ValleyX Robotic Wiki!
 
-* Create a github account - Go http://github.com and click on create an account.  Once created, email your username to valleyxchristian@gmail and I will add you to the ValleyX Repository
+* All programming students must create a github account - Go http://github.com and click on create an account.  Once created, email your username to valleyxchristian@gmail and I will add you to the ValleyX Repository
 
-* [How To Setup Robotic SW on PC](https://github.com/ValleyX/SkyStone/wiki/How-to-install-SW-on-a-PC)
+* [How To Setup Robotic SW on any PC](https://github.com/ValleyX/SkyStone/wiki/How-to-install-SW-on-a-PC)
 
-* [Git Instructions](Git-Instructions)
+* [How to use git to team program and share code](Git-Instructions)
 
-* [Programming Flow Example](Programming-Flow-Example)
+* [Programming Flow Example to design autonomous mode](Programming-Flow-Example)
 
 * [Some Basic Java Instructions](https://www.learnjavaonline.org)
 
