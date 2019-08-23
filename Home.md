@@ -2,7 +2,9 @@
 
 * All programming students must create a github account - Go http://github.com and click on create an account.  Once created, email your username to valleyxchristian@gmail and I will add you to the ValleyX Repository
 
-* [How To Setup Robotic SW on any PC](https://github.com/ValleyX/SkyStone/wiki/How-to-install-SW-on-a-PC)
+* [Robotics Java Classes](Java-Classes-Layout-for-Robotics)
+
+* [How To Setup Robotic SW on any PC](How-to-install-SW-on-a-PC)
 
 * [How to use git to team program and share code](Git-Instructions)
 
