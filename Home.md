@@ -1,4 +1,4 @@
-#Welcome to the ValleyX Robotic Wiki!
+# Welcome to the ValleyX Robotic Wiki!
 
 * Create a github account - Go http://github.com and click on create an account.  Once created, email your username to valleyxchristian@gmail and I will add you to the ValleyX Repository
 
@@ -10,5 +10,4 @@
 
 * [Some Basic Java Instructions](https://www.learnjavaonline.org)
 
-Need Schoology account - 
-[Basic Robotics Java Videos](https://app.schoology.com/page/1308817258)
+
