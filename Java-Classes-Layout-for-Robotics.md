@@ -1,1 +1,1 @@
-[Java Classes](images/JavaClassExplain.png)
+[[Java Classes](images/JavaClassExplain.png)]
