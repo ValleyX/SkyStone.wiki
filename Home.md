@@ -4,9 +4,9 @@
 
 * [Robotics Java Classes](Java-Classes-Layout-for-Robotics)
 
-* [How to use git to team program and share code](Git-Instructions)
-
 * [Programming Flow Example to design autonomous mode](Programming-Flow-Example)
+
+* [How to use git to team program and share code](Git-Instructions)
 
 * [How to wirelessly load program to robot](Wirelessly-Loading-Program)
 
