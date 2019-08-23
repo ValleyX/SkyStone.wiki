@@ -8,6 +8,8 @@
 
 * [Programming Flow Example to design autonomous mode](Programming-Flow-Example)
 
+* [How to wirelessly load program to robot](Wirelessly-Loading-Program)
+
 * [Some Basic Java Instructions](https://www.learnjavaonline.org)
 
 
