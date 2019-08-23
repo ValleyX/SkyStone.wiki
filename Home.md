@@ -4,8 +4,6 @@
 
 * [Robotics Java Classes](Java-Classes-Layout-for-Robotics)
 
-* [How To Setup Robotic SW on any PC](How-to-install-SW-on-a-PC)
-
 * [How to use git to team program and share code](Git-Instructions)
 
 * [Programming Flow Example to design autonomous mode](Programming-Flow-Example)
@@ -13,5 +11,7 @@
 * [How to wirelessly load program to robot](Wirelessly-Loading-Program)
 
 * [Some Basic Java Instructions](https://www.learnjavaonline.org)
+
+* [How To Setup Robotic SW on any PC](How-to-install-SW-on-a-PC)
 
 
